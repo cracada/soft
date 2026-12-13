@@ -12,3 +12,6 @@
 |PDF|SumatraPDF <br> https://www.sumatrapdfreader.org|
 |网盘直链|NFD [Demo](https://lz.qaiu.top/)<br> https://github.com/qaiu/netdisk-fast-download|
 |文件搜索 |Everything<br /> https://www.voidtools.com/|
+
+|字体|https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono|
+|||
